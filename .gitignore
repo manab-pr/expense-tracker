@@ -1,1 +1,10 @@
 *.env
+.env
+
+# Build output
+*.exe
+*.exe~
+*.out
+*.test
+tmp/
+bin/
